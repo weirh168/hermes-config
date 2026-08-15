@@ -1,0 +1,67 @@
+# Hermes配置
+.env
+*.env
+*.env.bak*
+.config.yaml
+auth.json
+auth.lock
+anes.env
+kimi.env
+deepseek.env
+
+# 日志文件
+*.log
+logs/
+botpy.log
+gateway-starts.log
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+*.dispatch.lock
+*.init.lock
+
+# 缓存文件
+cache/
+bootstrap-cache/
+provider_models_cache.json
+skills_prompt_snapshot.json
+
+# 进程文件
+gateway.pid
+gateway.lock
+processes.json
+.gateway-planned-stop.json
+.skip_upstream_prompt
+.mcp-discovery.lock
+.update_check
+.backup.lock
+
+# 临时文件
+nul
+desktop-build-stamp.json
+web-ui-build-stamp.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+.npmrc
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 备份文件
+*.bak
+*.bak-*
+*.corrupt*
